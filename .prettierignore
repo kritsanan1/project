@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+.vite/
+
+# Generated files
+*.min.js
+*.min.css
+
+# Config files that should maintain their formatting
+.gitignore
